@@ -20,7 +20,7 @@
 
 ## Sample Extract Format
 
-| id_referral | id_case | dt_event | tx_event_description   |
+| id_referral | id_case | dt_event | tx_event_type   |
 |-------------|---------|----------|------------------------|
 | 123         | 4444    | 20170902 | `Service Confirmation` |
 | 123         | 4444    | 20170903 | `Initial Contact`      |
