@@ -29,8 +29,8 @@
 | 456         | 7777    | 20170909 | `Initial Contact`      |
 | 456         | 7777    | 20170910 | `Initial Face-to-Face` |
 | 456         | 7777    | 20170917 | `Weekly Meeting`       |
-| 456         | 7777    | 20170912 | `Weekly Meeting`       |
-| 456         | 7777    | 20170912 | `End of Service`       |
+| 456         | 7777    | 20170924 | `Weekly Meeting`       |
+| 456         | 7777    | 20170925 | `End of Service`       |
 | 789         | 1010    | 20170802 | `Service Confirmation` |
 | 789         | 1010    | 20170803 | `Initial Contact`      |
 
