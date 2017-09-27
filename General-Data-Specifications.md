@@ -1,14 +1,12 @@
-# Dataset Specifications
-
-## File Format (CSV)
+# File Format (CSV)
 
 As of the date of this specification, a comma-separated value (CSV) file is the required method of transmission to the SSDX. As the CSV format is non-standardized, this requirement may change as the transmitted data become more complex.
 
-## Size (Overall File Size)
+# Size (Overall File Size)
 
 Each dataset should be provided in a single CSV file. As of the date of this specification, we do not anticipate file sizes in excess of 1GB in size. Prior to the submission of files in excess of 1GB, contact mattbro@uw.edu or mienko@uw.edu to discuss the content of the file. 
 
-## File Name
+# File Name
 
 The submitted files should adhere to the following format: `extract_type_YYYYMMDD_provider_name.csv`, where 
 
